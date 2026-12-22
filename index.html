@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Operations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>JavaScript Array Operations</h1>
+        <p class="subtitle">Explore Arrays and Functions</p>
+
+        <div class="input-section">
+            <label>Enter Numbers (separated by commas)</label>
+
+            <input
+                type="text"
+                id="arrayInput"
+                value="4, 8, 2, 11, 6, 7, 10"
+                placeholder="Example: 4, 8, 2, 11"
+            >
+
+            <button id="calculateBtn">Calculate Results</button>
+        </div>
+
+        <div class="array-section">
+            <h3>Your Array</h3>
+            <div id="arrayDisplay" class="array-display"></div>
+        </div>
+
+        <div class="results">
+
+            <div class="result-card">
+                <h3>Maximum Number</h3>
+                <p id="maximum">--</p>
+            </div>
+
+            <div class="result-card">
+                <h3>Sum of Elements</h3>
+                <p id="sum">--</p>
+            </div>
+
+            <div class="result-card">
+                <h3>Odd Numbers</h3>
+                <p id="odd">--</p>
+            </div>
+
+        </div>
+
+        <p id="error" role="alert"></p>
+
+        <button id="resetBtn" class="reset-btn">Reset Array</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
